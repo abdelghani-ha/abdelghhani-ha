@@ -8,11 +8,8 @@ I am interested in data analysis, predictive modeling, and transforming data int
 - Exploratory data analysis (EDA) and interpretation of results  
 - Working with real-world datasets and business-oriented problems  
 
-## 📌 Featured Project
-- **Medical Insurance Cost Analysis**  
-  Data analysis project aimed at identifying the main factors influencing medical insurance costs.  
-  The project focuses on understanding cost drivers and highlighting their business and social impact.  
-  👉 Project repository: (link added in the next step)
+👉 Project repository: https://github.com/abdelghani-ha/medical-insurance-cost-analysis
+
 
 ## 🧰 Skills
 - **Languages**: Python, R, SQL  
